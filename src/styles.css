@@ -157,3 +157,9 @@ th,td{padding:12px 15px;font-size:10px}.summary-row{padding:11px 15px;font-size:
 @media(max-width:700px){.data-header{height:60px}.data-logo{font-size:18px}.data-beta{font-size:8px}.data-main{padding:30px 18px}.data-title-row h2{font-size:34px}.data-title-row p{font-size:14px}.upload-btn{font-size:13px}.data-demo-note{font-size:11px}.data-metrics strong{font-size:24px}.data-metrics small{font-size:11px}.data-table-head strong{font-size:14px}.data-table-head span{font-size:11px}.data-table-wrap th,.data-table-wrap td{font-size:12px;padding:11px 12px}.data-table-wrap th{font-size:11px}.data-bar-row{font-size:11px}}
 /* Keep the analyzer readable and centered on wide portfolio screens. */
 .data-main{width:100%;margin-inline:auto}
+
+/* Portfolio audit: raise muted labels above WCAG AA contrast on dark panels. */
+.data-file-card small,.data-metrics small,.data-table-head span,.summary-head{color:#89969b}
+.data-title-row h1{font-size:clamp(38px,3.4vw,48px);line-height:1.12;letter-spacing:-.05em}
+@media(max-width:700px){.data-title-row h1{font-size:34px}}
+.data-title-row h1{font:600 clamp(38px,3.4vw,48px)/1.12 var(--display);letter-spacing:-.05em;color:#e9eeeb;margin:0 0 10px}
