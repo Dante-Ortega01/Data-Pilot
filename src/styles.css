@@ -143,3 +143,17 @@ th,td{padding:12px 15px;font-size:10px}.summary-row{padding:11px 15px;font-size:
 .data-table-card{overflow:hidden}
 .data-visual-card{background:linear-gradient(115deg,#121d1c,#131a1b 70%);border-color:#30403d}
 @media(max-width:700px){.data-header{position:relative}.data-beta{padding:4px 6px}}
+/* Portfolio readability pass: readable data labels, centered working width, clearer table. */
+.data-header{height:72px}.data-logo{font-size:22px}.data-beta{font-size:10px}.data-local{font-size:12px}
+.data-main{max-width:1320px;padding:clamp(36px,4vw,56px) clamp(24px,3vw,40px) 48px}
+.data-title-row h2{font-size:clamp(38px,3.4vw,48px);line-height:1.12}.data-title-row p{font-size:16px;line-height:1.65}
+.upload-btn{font-size:14px;padding:14px 18px}.data-demo-note{font-size:12px;padding:13px 15px;line-height:1.5}
+.data-file-card strong{font-size:14px}.data-file-card small{font-size:11px}.data-file-card button{font-size:12px}
+.data-metrics>div{padding:18px}.data-metrics>div>span{font-size:10px;letter-spacing:.1em}.data-metrics strong{font-size:30px}.data-metrics small{font-size:12px}
+.data-table-head strong{font-size:15px}.data-table-head span{font-size:12px}.data-table-head button{font-size:12px;padding:9px 11px}
+.data-table-wrap table{min-width:640px}.data-table-wrap th,.data-table-wrap td{padding:14px 16px;font-size:14px;line-height:1.45}.data-table-wrap th{font-size:12px}.data-table-wrap th small{font-size:10px}
+.data-visual-head strong{font-size:13px}.data-visual-head span{font-size:9px}.data-bar-row{font-size:12px}.data-bar-row>b{font-size:11px}
+.summary-row{font-size:12px}.summary-head{font-size:10px}.python-note h3{font-size:20px}.python-note p{font-size:13px;line-height:1.7}.python-note>a{font-size:13px}.data-footnote{font-size:10px}
+@media(max-width:700px){.data-header{height:60px}.data-logo{font-size:18px}.data-beta{font-size:8px}.data-main{padding:30px 18px}.data-title-row h2{font-size:34px}.data-title-row p{font-size:14px}.upload-btn{font-size:13px}.data-demo-note{font-size:11px}.data-metrics strong{font-size:24px}.data-metrics small{font-size:11px}.data-table-head strong{font-size:14px}.data-table-head span{font-size:11px}.data-table-wrap th,.data-table-wrap td{font-size:12px;padding:11px 12px}.data-table-wrap th{font-size:11px}.data-bar-row{font-size:11px}}
+/* Keep the analyzer readable and centered on wide portfolio screens. */
+.data-main{width:100%;margin-inline:auto}
